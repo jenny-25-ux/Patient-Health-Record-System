@@ -1,0 +1,8 @@
+# Local database credentials
+db.php
+
+# Database backups
+*.sql
+
+# Temporary files
+*.log
